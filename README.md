@@ -6,7 +6,7 @@ It allows users to create friendships and explore communities using BFS and DFS 
 </p>
 
 
-<h2>📌 Features</h2>
+<h2>Features</h2>
 <ul>
   <li>Graph implementation using adjacency list</li>
   <li>Custom Queue (Linked List based)</li>
@@ -29,7 +29,7 @@ It allows users to create friendships and explore communities using BFS and DFS 
 
 <hr>
 
-<h2>⚙️ How It Works</h2>
+<h2>How It Works</h2>
 <ol>
   <li>User enters number of people (vertices)</li>
   <li>Inputs friendship pairs in format: <b>name1,name2</b></li>
@@ -65,14 +65,13 @@ john doe
 
 <hr>
 
-<h2>📥 Clone Repository</h2>
+<h2>Clone Repository</h2>
 <p>Use the following command to clone this repository:</p>
 
-<h3>git clone</h3>
 <pre>
 https://github.com/mharoon1434/Social-network-graph-cpp.git
 </pre>
-<h3>Access File</h3>
+<pre>
 cd social-network-graph-cpp
 </pre>
 
