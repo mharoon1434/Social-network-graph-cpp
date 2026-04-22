@@ -20,7 +20,7 @@ It allows users to create friendships and explore communities using BFS and DFS 
 
 <hr>
 
-<h2>🧠 Data Structures Used</h2>
+<h2>Data Structures Used</h2>
 <ul>
   <li>Singly Linked List (Queue)</li>
   <li>Doubly Linked List</li>
