@@ -41,8 +41,6 @@ It allows users to create friendships and explore communities using BFS and DFS 
 
 <h2>Sample Input</h2>
 <pre>
-Enter the number of user 5
-
 Enter friendship pair in format [ali,sara] And [0,0] for end
 
 1 : ali,sara
